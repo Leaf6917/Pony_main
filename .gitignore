@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Python / FastAPI backend
+fastapi-backend/__pycache__/
+fastapi-backend/*.db
+fastapi-backend/*.pyc
